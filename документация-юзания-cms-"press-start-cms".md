@@ -12,5 +12,5 @@
 
 
 {
-   text=>"qwwq"
+text=>"qwwq"
 }
