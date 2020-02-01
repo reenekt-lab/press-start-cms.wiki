@@ -1,1 +1,1 @@
-Welcome to the press-start-cms wiki!
+[Как создать свою тему](документация-юзания-cms-"press-start-cms")
